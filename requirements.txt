@@ -1,0 +1,14 @@
+# Core
+numpy
+scipy
+matplotlib
+
+# Speech-to-text (offline Whisper; the model downloads once on first use) and audio output
+faster-whisper
+sounddevice
+
+# NOTE: UHD (the USRP driver + its Python bindings) is NOT on PyPI in a usable form.
+# Install it with conda-forge:
+#     conda create -n uhd -c conda-forge python=3.11 uhd
+#     conda activate uhd
+#     pip install -r requirements.txt

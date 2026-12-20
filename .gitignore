@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings and everything heard on the air stays on this PC
+config.json
+airband_log.csv
+clips/
+*.wav
+selftest_airband.png
+
+# OS
+.DS_Store
+Thumbs.db
+airband_stt_error.log

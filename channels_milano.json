@@ -1,0 +1,67 @@
+{
+  "_note": "Milan-area VHF airband channels (AM). Frequencies change: check the current Italian AIP (ENAV). Sources used Dec 2026: skyvector.com (LIML, LIMC) and scramble.nl airfield guides. Linate ATIS is listed as 136.375 by some sources and 135.550 by others. 'atis': true = continuous broadcast, transcribed at most every 5 minutes.",
+  "default": "Milano towers & ground",
+  "groups": {
+    "125.625 (single channel)": [
+      {"f": 125.625, "name": "125.625"}
+    ],
+    "ATIS test (always talking)": [
+      {"f": 120.025, "name": "Malpensa ATIS arr", "atis": true},
+      {"f": 121.625, "name": "Malpensa ATIS dep", "atis": true}
+    ],
+    "ATIS test Linate": [
+      {"f": 135.550, "name": "Linate ATIS (a)", "atis": true},
+      {"f": 136.375, "name": "Linate ATIS (b)", "atis": true}
+    ],
+    "Milano towers & ground": [
+      {"f": 118.100, "name": "Linate TWR"},
+      {"f": 118.400, "name": "Linate TWR 2"},
+      {"f": 119.000, "name": "Malpensa TWR"},
+      {"f": 119.250, "name": "Linate DEL"},
+      {"f": 120.900, "name": "Malpensa DEL/GND W"},
+      {"f": 121.500, "name": "Emergency"},
+      {"f": 121.800, "name": "Linate GND"},
+      {"f": 121.850, "name": "Malpensa GND N"},
+      {"f": 121.900, "name": "Malpensa GND W"}
+    ],
+    "Linate": [
+      {"f": 118.100, "name": "Linate TWR"},
+      {"f": 118.400, "name": "Linate TWR 2"},
+      {"f": 119.250, "name": "Linate DEL"},
+      {"f": 121.500, "name": "Emergency"},
+      {"f": 121.800, "name": "Linate GND"}
+    ],
+    "Malpensa": [
+      {"f": 119.000, "name": "Malpensa TWR"},
+      {"f": 120.025, "name": "Malpensa ATIS arr", "atis": true},
+      {"f": 120.900, "name": "Malpensa DEL/GND W"},
+      {"f": 121.500, "name": "Emergency"},
+      {"f": 121.625, "name": "Malpensa ATIS dep", "atis": true},
+      {"f": 121.850, "name": "Malpensa GND N"},
+      {"f": 121.900, "name": "Malpensa GND W"}
+    ],
+    "Milano radar / approach": [
+      {"f": 126.300, "name": "Milano RADAR S"},
+      {"f": 126.750, "name": "Milano RADAR N"},
+      {"f": 128.350, "name": "Malpensa TWR 2"},
+      {"f": 132.700, "name": "Milano APP arr"},
+      {"f": 133.175, "name": "Milano RADAR"},
+      {"f": 134.175, "name": "Milano RADAR"}
+    ],
+    "All Milano (heavy, 20 MS/s)": [
+      {"f": 118.100, "name": "Linate TWR"},
+      {"f": 119.000, "name": "Malpensa TWR"},
+      {"f": 119.250, "name": "Linate DEL"},
+      {"f": 120.900, "name": "Malpensa DEL/GND W"},
+      {"f": 121.500, "name": "Emergency"},
+      {"f": 121.800, "name": "Linate GND"},
+      {"f": 121.900, "name": "Malpensa GND W"},
+      {"f": 126.300, "name": "Milano RADAR S"},
+      {"f": 126.750, "name": "Milano RADAR N"},
+      {"f": 128.350, "name": "Malpensa TWR 2"},
+      {"f": 132.700, "name": "Milano APP arr"},
+      {"f": 134.175, "name": "Milano RADAR"},
+      {"f": 136.375, "name": "Linate ATIS", "atis": true}
+    ]
+  }
+}
